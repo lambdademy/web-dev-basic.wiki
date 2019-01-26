@@ -9,7 +9,9 @@
 **Tên Nhóm:**
 
 **Trưởng nhóm:     |  Điện thoại:       | Email:**
+
 **Thành viên 2:    |  Điện thoại:       | Email:**
+
 **Thành viên 2:    |  Điện thoại:       | Email:**
 
 # 2. Thiết lập môi trường làm việc (IDE) & làm quen với Git
