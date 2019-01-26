@@ -1,1 +1,1 @@
-Welcome to the web-dev-basic wiki!
+Xin chào, bạn hãy bắt đầu với bài học đầu tiên này nhé: https://github.com/lambdademy/web-dev-basic/wiki/Tu%C3%A2%CC%80n-1:-Web-Foundations---HTML,-CSS,-Git
