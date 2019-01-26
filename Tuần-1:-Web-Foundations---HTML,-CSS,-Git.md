@@ -8,9 +8,9 @@
 
 **Tên Nhóm:**
 
-**Trưởng nhóm:     |  Điện thoại:       | Email:         **
-**Thành viên 2:    |  Điện thoại:       | Email:         **
-**Thành viên 2:    |  Điện thoại:       | Email:         **
+**Trưởng nhóm:     |  Điện thoại:       | Email:**
+**Thành viên 2:    |  Điện thoại:       | Email:**
+**Thành viên 2:    |  Điện thoại:       | Email:**
 
 # 2. Thiết lập môi trường làm việc (IDE) & làm quen với Git
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
