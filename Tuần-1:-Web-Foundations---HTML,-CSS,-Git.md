@@ -6,6 +6,9 @@
 
 Để tìm đồng đội thì các bạn hãy tự giới thiệu về mình trong channel [#tìm-đồng-đội](https://discord.gg/5DST9D), hãy chia sẻ một số điểm đặc biệt về bản thân, ý tưởng của bạn nếu có và mong muốn tìm đồng đội như thế nào. Sau đó hãy đặt tên cho nhóm của mình và gửi vào đây: https://discord.gg/69nxCNr với mẫu như sau:
 
+***
+
+
 **Tên Nhóm:**
 
 **Trưởng nhóm:     |  Điện thoại:       | Email:**
@@ -15,6 +18,9 @@
 **Thành viên 2:    |  Điện thoại:       | Email:**
 
 **Ý tưởng dự án:**
+
+***
+
 
 # 2. Thiết lập môi trường làm việc (IDE) & làm quen với Git
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
