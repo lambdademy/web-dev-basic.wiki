@@ -29,11 +29,12 @@ Các bạn cố gắng hoàn thành thử thách này trong 1-2 ngày nhé!
 # 2. Thiết lập môi trường làm việc (IDE) & làm quen với Git
 
 3 công cụ chính mà chúng ta sẽ sử dụng trong suốt qua trình học đó là:
-- Github
+- Git + Github
 - Repl.it https://repl.it . 
 - VS Code: https://code.visualstudio.com/
 
 **challenge2.1**
+
 Bạn hãy tạo tài khoản Github và Repl.it, sau đó vào link sau: https://repl.it/languages/html, bạn sẽ thấy giao diện như bên dưới 
 
 ![repl.it](https://i.imgur.com/YdC1W1r.png)
@@ -50,6 +51,24 @@ Lúc này bạn hãy quay về Github Repo CV của bạn (ví dụ: https://git
 - Repl.it: (ví dụ: https://disastrousbouncyboolean--fountainheadle.repl.co/ ) 
 
 ***
+
+
+**challenge2.2**
+
+Bây giờ, bạn sẽ thực hiện 1 thử thách khó hơn 1 xíu, đầu tiên là bạn cần cài đặt git (hướng dẫn: https://git-scm.com/book/vi/v1/B%E1%BA%AFt-%C4%90%E1%BA%A7u-C%C3%A0i-%C4%90%E1%BA%B7t-Git ) và VS Code. 
+
+Sau khi cài đặt xong, bạn hay quay lại Repo github CV của mình (ví dụ: https://github.com/lambdademy/mycv ) , bấm vào button `Clone or Download` , sau đó click vào `use Https` và copy đường dẫn git (ví dụ: https://github.com/lambdademy/mycv.git ) . 
+
+> Ở đây chúng ta dùng https hay vì ssh để tránh 1 số vấn đề phát sinh rắc rối, trong quá trình làm việc thực tế tôi khuyến khích các bạn sử dụng ssh. 
+
+Lúc này, bạn hãy mở [https://www.codehub.vn/Lam-Quen-Voi-Terminal-Tren-Linux](Terminal) , nếu bạn sử dụng Windows thì có thể sử dụng http://cmder.net/ để thay thế. 
+
+Sau khi mở Terminal ra, bạn hãy gõ
+
+`git clone https://github.com/lambdademy/mycv.git` ( lưu ý thay đổi `https://github.com/lambdademy/mycv.git` thành đường dẫn của bạn ) 
+
+
+
 
 
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
