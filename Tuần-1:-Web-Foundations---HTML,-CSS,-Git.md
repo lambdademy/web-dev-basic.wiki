@@ -33,7 +33,7 @@ Các bạn cố gắng hoàn thành thử thách này trong 1-2 ngày nhé!
 - Repl.it https://repl.it . 
 - VS Code: https://code.visualstudio.com/
 
-**challenge2.1**
+**challenge1.2**
 
 Bạn hãy tạo tài khoản Github và Repl.it, sau đó vào link sau: https://repl.it/languages/html, bạn sẽ thấy giao diện như bên dưới 
 
@@ -53,9 +53,9 @@ Lúc này bạn hãy quay về Github Repo CV của bạn (ví dụ: https://git
 ***
 
 
-**challenge2.2**
+**challenge1.3**
 
-Bây giờ, bạn sẽ thực hiện 1 thử thách khó hơn 1 xíu, đầu tiên là bạn cần cài đặt git (hướng dẫn: https://git-scm.com/book/vi/v1/B%E1%BA%AFt-%C4%90%E1%BA%A7u-C%C3%A0i-%C4%90%E1%BA%B7t-Git ) và VS Code. 
+Bây giờ, bạn sẽ thực hiện 1 thử thách khó hơn 1 xíu, đầu tiên là bạn cần cài đặt git ([Hướng dẫn cài git](https://git-scm.com/book/vi/v1/B%E1%BA%AFt-%C4%90%E1%BA%A7u-C%C3%A0i-%C4%90%E1%BA%B7t-Git )) và VS Code. 
 
 Sau khi cài đặt xong, bạn hay quay lại Repo github CV của mình (ví dụ: https://github.com/lambdademy/mycv ) , bấm vào button `Clone or Download` , sau đó click vào `use Https` và copy đường dẫn git (ví dụ: https://github.com/lambdademy/mycv.git ) . 
 
@@ -65,8 +65,37 @@ Lúc này, bạn hãy mở [https://www.codehub.vn/Lam-Quen-Voi-Terminal-Tren-Li
 
 Sau khi mở Terminal ra, bạn hãy gõ
 
-`git clone https://github.com/lambdademy/mycv.git` ( lưu ý thay đổi `https://github.com/lambdademy/mycv.git` thành đường dẫn của bạn ) 
+`git clone https://github.com/lambdademy/mycv.git` ( lưu ý thay đổi `https://github.com/lambdademy/mycv.git` thành đường dẫn của bạn ) , hay sử dụng tài khoản github của bạn để đăng nhập khi được hỏi. 
 
+Sau khi tải xong, bạn hãy mở thư mục code mới tải về, nếu bạn không biêt đó là thư mục nào thì có thể gõ lệnh `pwd` (Linux/Mac) hoặc `echo %cd%` (Windows) 
+
+Bây giờ, bạn hãy mở VS Code ra, chọn Menu File --> Open và tìm tới thư mục code bạn mở tải về để mở ra. Lúc này bạn sẽ thấy file `index.html` , bạn hãy mở file đó ra và thay đổi điều gì đó tùy ý và Save lại . 
+
+Bây giờ bạn hãy nhìn vào thanh menu bên trái của VS Code, chọn vào Icon Source Control. 
+
+![Source control](https://i.imgur.com/6BgbRRi.png)
+
+Sau đó chọn vào dấu Tick (bên phải chữ SOURCE CONTROL), hãy điền ghi chú (Commit message) của bạn 
+
+![Commit message](https://i.imgur.com/8riPHSa.png)
+
+Sau đó, bấm vào menu (có dấu 3 chấm *** ) bên phải dấu Tick và chọn Push. Sau khi push xong thì bạn có thể mở github.com và kiểm tra xem code mình đã được cập nhật chưa, nếu nó đã cập nhật và thể hiện trạng thái thời gian chỉnh sửa gần đây nghĩa là bạn đã thành công. 
+
+![](https://i.imgur.com/apywSAf.png)
+
+
+Bây giờ, bạn hãy chụp màn hình lại trang github của bạn và nộp bài vào [#submissions1](https://discord.gg/69nxCNr) với theo nội dung bên dưới: 
+
+
+***
+
+**Submission1.3**
+
+- Tên nhóm:
+- Tên Thành viên: 
+Gửi kèm file hình chụp bên trên
+
+***
 
 
 
