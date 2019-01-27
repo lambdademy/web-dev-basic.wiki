@@ -39,7 +39,7 @@ Bạn hãy tạo tài khoản Github và Repl.it, sau đó vào link sau: https:
 
 ![repl.it](https://i.imgur.com/YdC1W1r.png)
 
-Lúc này bạn hãy quay về Github Repo CV của bạn (ví dụ: https://github.com/lambdademy/mycv ) và copy nội dung của file `index.html` ở Github vào trong file `index.htmlt ở Repl.it. Sau đó bấm button `Run` và CV của bạn sẽ hiện ra ở cửa số của Repl.it, hãy copy URL ở cửa sổ Result và nộp bài vào [#submissions1](https://discord.gg/69nxCNr) với theo nội dung bên dưới: 
+Lúc này bạn hãy quay về Github Repo CV của bạn (ví dụ: https://github.com/lambdademy/mycv ) và copy nội dung của file `index.html` ở Github vào trong file `index.html` ở Repl.it. Sau đó bấm button `Run` và CV của bạn sẽ hiện ra ở cửa số của Repl.it, hãy copy URL ở cửa sổ Result và nộp bài vào [#submissions1](https://discord.gg/69nxCNr) với theo nội dung bên dưới: 
 
 
 ***
