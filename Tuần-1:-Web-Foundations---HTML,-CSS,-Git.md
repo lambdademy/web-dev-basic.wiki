@@ -19,6 +19,8 @@
 
 **Ý tưởng dự án:**
 
+Các bạn cố gắng hoàn thành thử thách này trong 1-2 ngày nhé!
+
 ***
 
 
