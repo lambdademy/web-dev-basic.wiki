@@ -97,7 +97,7 @@ Gửi kèm file hình chụp bên trên
 
 ***
 
-
+Nếu bạn gặp thắc mắc, hãy đặt câu hỏi tại đây: https://discord.gg/8aDqg9F 
 
 
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
