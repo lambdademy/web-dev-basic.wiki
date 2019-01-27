@@ -15,11 +15,9 @@
  
 **Tên Nhóm:**
 
-**Trưởng nhóm:     |  Điện thoại:       | Email:**
-
-**Thành viên 2:    |  Điện thoại:       | Email:**
-
-**Thành viên 2:    |  Điện thoại:       | Email:**
+- **Trưởng nhóm:     |  Điện thoại:       | Email:**
+- **Thành viên 2:    |  Điện thoại:       | Email:**
+- **Thành viên 2:    |  Điện thoại:       | Email:**
 
 **Ý tưởng dự án:**
 
@@ -47,9 +45,9 @@ Lúc này bạn hãy quay về Github Repo CV của bạn (ví dụ: https://git
 
 **Submission1.2**
 
-Tên nhóm:
-Tên Thành viên: 
-Repl.it: (ví dụ: https://disastrousbouncyboolean--fountainheadle.repl.co/ ) 
+- Tên nhóm:
+- Tên Thành viên: 
+- Repl.it: (ví dụ: https://disastrousbouncyboolean--fountainheadle.repl.co/ ) 
 
 ***
 
