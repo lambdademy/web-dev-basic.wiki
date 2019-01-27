@@ -61,7 +61,7 @@ Sau khi cài đặt xong, bạn hay quay lại Repo github CV của mình (ví d
 
 > Ở đây chúng ta dùng https hay vì ssh để tránh 1 số vấn đề phát sinh rắc rối, trong quá trình làm việc thực tế tôi khuyến khích các bạn sử dụng ssh. 
 
-Lúc này, bạn hãy mở [https://www.codehub.vn/Lam-Quen-Voi-Terminal-Tren-Linux](Terminal) , nếu bạn sử dụng Windows thì có thể sử dụng http://cmder.net/ để thay thế. 
+Lúc này, bạn hãy mở [Terminal](https://www.codehub.vn/Lam-Quen-Voi-Terminal-Tren-Linux) , nếu bạn sử dụng Windows thì có thể sử dụng http://cmder.net/ để thay thế. 
 
 Sau khi mở Terminal ra, bạn hãy gõ
 
