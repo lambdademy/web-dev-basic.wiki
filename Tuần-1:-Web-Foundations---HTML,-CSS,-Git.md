@@ -102,4 +102,4 @@ Nếu bạn gặp thắc mắc, hãy đặt câu hỏi tại đây: https://disc
 
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
-# 5. Xuất bản sử dụng gitlab pages
+# 5. Optional: kết nối domain vào Repl.it 
