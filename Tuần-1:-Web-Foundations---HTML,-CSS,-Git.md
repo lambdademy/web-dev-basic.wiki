@@ -102,16 +102,20 @@ Nếu bạn gặp thắc mắc, hãy đặt câu hỏi tại đây: https://disc
 
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
 
-[HTML](https://vi.wikipedia.org/wiki/HTML) là nền tảng kỹ thuật quan trọng cấu tạo lên 1 website, hay nói 1 cách nôm na là những gì bạn thấy khi vào 1 website được tạo ra từ mã HTML. HTML, CSS và Javascript là 3 chủ đề quan trọng nhất bạn cần nắm rõ để có thể xây dựng 1 website.  Đặc biệt nhất, chúng ta sẽ quan tâm chủ yếu vào Javascript (JS) trong toàn bộ khóa học vì JS có thể nói là ngôn ngữ thực dụng nhất dành cho một người mới bắt đầu học về web đứng trên nhiều khía cạnh khác nhau: dễ tiếp cận, phù hợp với người mới bắt đầu, rất nhiều cơ hội nghề nghiệp, và cộng đồng cực lớn ( [xem thêm](https://www.bestprogramminglanguagefor.me/why-learn-javascript)
+[HTML](https://vi.wikipedia.org/wiki/HTML) là nền tảng kỹ thuật quan trọng cấu tạo lên 1 website, hay nói 1 cách nôm na là những gì bạn thấy khi vào 1 website được tạo ra từ mã HTML. HTML, CSS và Javascript là 3 chủ đề quan trọng nhất bạn cần nắm rõ để có thể xây dựng 1 website.  Đặc biệt nhất, chúng ta sẽ quan tâm chủ yếu vào Javascript (JS) trong toàn bộ khóa học vì JS có thể nói là ngôn ngữ thực dụng nhất dành cho một người mới bắt đầu học về web đứng trên nhiều khía cạnh khác nhau: dễ tiếp cận, phù hợp với người mới bắt đầu, rất nhiều cơ hội nghề nghiệp, và cộng đồng cực lớn ( [xem thêm](https://www.bestprogramminglanguagefor.me/why-learn-javascript) )
 
 Tuy nhiên, LambdaDemy sẽ không dạy bạn các viết mã HTML hay từng thẻ HTML có nghĩa là gì.
 
 Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>Nội dung hiển thị của thẻ h1</h1>`
 # Nội dung hiển thị của thẻ h1
 
-Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html)
+Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết về HTML hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html) . 
 
 
 **challenge3.1**
+
+Bây giờ bạn đã có nhóm của mình, đã có ý tửong, đã biết cách sử dụng github, Repl.it ... bây giờ là là lúc chúng ta sẽ bắt đầu làm 1 điều cụ thể. Đó là xây dựng [https://www.google.com/search?ei=9vleXKWYGcn_wAOwwJnIBQ&q=landing+page+l%C3%A0+g%C3%AC&oq=landing+page+&gs_l=psy-ab.3.0.0j0i67j0j0i67j0l3j0i67l2j0.191666.194430..195759...0.0..0.110.1234.10j3......0....1..gws-wiz.......0i71j0i131.gbiNVWExtuE](landing page) cho ý tưởng của mình. 
+
+
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
 # 5. Optional: kết nối domain vào Repl.it 
