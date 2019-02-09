@@ -112,9 +112,26 @@ Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>Nội d
 Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết về HTML hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html) . 
 
 
-**challenge3.1**
+**challenge1.4**
 
-Bây giờ bạn đã có nhóm của mình, đã có ý tửong, đã biết cách sử dụng github, Repl.it ... bây giờ là là lúc chúng ta sẽ bắt đầu làm 1 điều cụ thể. Đó là xây dựng [https://www.google.com/search?ei=9vleXKWYGcn_wAOwwJnIBQ&q=landing+page+l%C3%A0+g%C3%AC&oq=landing+page+&gs_l=psy-ab.3.0.0j0i67j0j0i67j0l3j0i67l2j0.191666.194430..195759...0.0..0.110.1234.10j3......0....1..gws-wiz.......0i71j0i131.gbiNVWExtuE](landing page) cho ý tưởng của mình. 
+Bây giờ bạn đã có nhóm của mình, đã có ý tưởng, đã biết cách sử dụng github, Repl.it ... bây giờ là là lúc chúng ta sẽ bắt đầu làm 1 điều cụ thể. Đó là xây dựng  [landing page](https://www.google.com/search?ei=9vleXKWYGcn_wAOwwJnIBQ&q=landing+page+l%C3%A0+g%C3%AC&oq=landing+page+&gs_l=psy-ab.3.0.0j0i67j0j0i67j0l3j0i67l2j0.191666.194430..195759...0.0..0.110.1234.10j3......0....1..gws-wiz.......0i71j0i131.gbiNVWExtu) cho ý tưởng của nhóm mình. 
+
+Bạn sẽ có 2 lựa chọn, đó là sử dụng github pages hoặc repl.it để host landing page của mình, tôi khuyến khích bạn sử dụng repl.it . 
+
+Thử thách của bạn như sau: 
+
+1.4.1 Hãy vào đây https://startbootstrap.com/themes/ và tìm cho mình 1 themes ưng ý hoặc có thể tìm trên github (ví dụ: https://github.com/brewhk/takeoff ) . 
+
+1.4.2 Sau khi tìm xong, bạn hãy tạo 1 project mới trên github hoặc trên repl.it và upload code landing page của mình lên đó. 
+
+1.4.3 Nếu bạn sử dụng github thì hãy xuất bản landing page của mình dùng github pages (như cách bạn làm với HTML CV của mình) , nếu bạn dùng repl.it thì hãy run để có 1 link landing page mà bạn đã chọn. Sau đó copy link landing page của nhóm bạn  
+
+
+**Submission1.4**
+
+- Tên nhóm:
+- Link Landing Page: (ví dụ: https://lambdademy.github.io/startbootstrap-new-age/ ) 
+***
 
 
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
