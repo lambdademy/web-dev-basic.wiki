@@ -130,8 +130,19 @@ Thử thách của bạn như sau:
 **Submission1.4**
 
 - Tên nhóm:
-- Link Landing Page: (ví dụ: https://lambdademy.github.io/startbootstrap-new-age/ ) 
+- Link Landing Page:
+
+   * <tên thành viên 1>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 2>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 3>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+
 ***
+
+**challenge1.5**
+
+Bây giờ, bạn hãy mở source của file `index.html` và cùng với nhóm của mình thay đổi toàn bộ nội dung (**chữ, hình ảnh** nhưng không thay đổi cấu trúc mà chỉ bõ bớt những phần thừa). Nội dung mới phải là Tiếng Việt và giới thiệu về sản phẩm/dự án của các bạn. 
+
+Cách học nhanh nhất đó là đọc code của những người chuyên nghiệp, tìm cách chỉnh sửa nó, 
 
 
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
