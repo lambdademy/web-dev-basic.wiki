@@ -181,4 +181,14 @@ Sau khi hoàn thành xong việc chỉnh sửa landing page của mình sư
 ***
 
 
-# 5. Optional: kết nối domain vào Repl.it 
+# 5. (Optional) Kết nối domain vào Repl.it 
+
+Đây là 1 bài tập nhỏ, nhưng mang nhiều ý nghĩa. Sau khi bạn hoàn thành được 1 sản phẩm dù là rất sơ khai với mình, hãy chia sẻ với bạn bè để nhận được góp ý. Bên cạnh đó, đây cũng là 1 cách để xây dựng portfolio cho bạn để có thể gây ấn tượng tốt hơn với nhà tuyển dụng hay thậm chí là bạn bè của bạn cũng có thể nhờ bạn làm website.  
+
+Để chia sẻ thì bạn cần có 1 domain cho website của mình, bạn có thể mua domain tại Namecheap hoặc Pavietnam, sẽ hơi rắc rối 1 xíu nếu bạn không có Visa hay Master Card, nhưng làm mới ở ngân hàng ACB 1 thẻ Debit chỉ mất 15' thôi. 
+
+Sau khi bạn có domain thì hãy gắn vào landing page của minh, đây là cách gắn domain vào Repl.it https://repl.it/site/docs/repls/web-hosting .
+
+Sau đó, hãy chia sẻ lên Facebook và tag https://www.facebook.com/LambdaDemy/ vào nhé!
+
+Chúc bạn thành công và đừng quên set lịch Office Hours nhé!
