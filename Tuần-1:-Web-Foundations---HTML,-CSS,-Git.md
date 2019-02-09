@@ -159,6 +159,26 @@ Sau khi chỉnh sửa xong, lúc này bạn đã có 1 landing page mới 
 
 ***
 
-
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
+
+Bây giờ là lúc bạn tìm hiểu về CSS [tại đây](https://developer.mozilla.org/vi/docs/Learn/Getting_started_with_the_web/CSS_basics) , sau đó hãy chỉnh sửa lại giao diện landing page của mình sử dụng css (bạn hãy tập trung vào sửa css, hạn chế chỉnh sửa html ở bài tập này nếu không thực sự cần thiết. 
+
+Như đã chia sẻ, tôi không tập trung vào việc diễn giải từng thuật ngữ của CSS vì tôi nghĩ Google làm điều này tốt hơn tôi. Khi tiếp cận 1 chủ đề mới, có thể bạn sẽ thấy khó hiểu, đó là bình thừong và hãy đặt câu hỏi trên Discord nhé. 
+
+Sau khi hoàn thành xong việc chỉnh sửa landing page của mình sử dụng css, bây giờ là lúc nộp bài tập . Chỉ cần bạn nắm được thuần thục HTML và CSS (dự kiến trong vài tuần tập trung cao độ), sau đó bạn có thể xin thực tập tại 1 công ty nào đó để tích lũy thêm kinh nghiệm, lúc này bạn đã có thể apply vào khá nhiều vị trí công việc với mức lưong 6-10 triệu hoặc hơn tùy vào kinh nghiệm của bạn. ( [xem thêm](https://vn.indeed.com/jobs?q=Nh%C3%A2n+Vi%C3%AAn+C%E1%BA%AFt+HTML) )
+
+
+**Submission1.6**
+
+
+- Tên nhóm:
+- Link Landing Page đã sửa css
+
+   * <tên thành viên 1>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 2>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 3>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+
+***
+
+
 # 5. Optional: kết nối domain vào Repl.it 
