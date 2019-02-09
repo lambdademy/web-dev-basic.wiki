@@ -101,5 +101,15 @@ Nếu bạn gặp thắc mắc, hãy đặt câu hỏi tại đây: https://disc
 
 
 # 3. Học cách sử dụng HTML thay đổi nội dung Landing Page sản phẩm
+
+[HTML](https://vi.wikipedia.org/wiki/HTML) là nền tảng kỹ thuật quan trọng cấu tạo lên 1 website, hay nói 1 cách nôm na là những gì bạn thấy khi vào 1 website được tạo ra từ mã HTML. HTML, CSS và Javascript là 3 chủ đề quan trọng nhất bạn cần nắm rõ để có thể xây dựng 1 website.  Đặc biệt nhất, chúng ta sẽ quan tâm chủ yếu vào Javascript (JS) trong toàn bộ khóa học vì JS có thể nói là ngôn ngữ thực dụng nhất dành cho một người mới bắt đầu học về web đứng trên nhiều khía cạnh khác nhau: dễ tiếp cận, phù hợp với người mới bắt đầu, rất nhiều cơ hội nghề nghiệp, và cộng đồng cực lớn ( [xem thêm](https://www.bestprogramminglanguagefor.me/why-learn-javascript)
+
+Tuy nhiên, LambdaDemy sẽ không dạy bạn các viết mã HTML hay từng thẻ HTML có nghĩa là gì.
+
+Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>nội dung hiển thị</h1>
+# nội dung hiển thị
+
+
+**challenge3.1**
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
 # 5. Optional: kết nối domain vào Repl.it 
