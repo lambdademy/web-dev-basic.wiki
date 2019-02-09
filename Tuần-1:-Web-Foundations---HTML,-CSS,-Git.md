@@ -106,8 +106,10 @@ Nếu bạn gặp thắc mắc, hãy đặt câu hỏi tại đây: https://disc
 
 Tuy nhiên, LambdaDemy sẽ không dạy bạn các viết mã HTML hay từng thẻ HTML có nghĩa là gì.
 
-Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>nội dung hiển thị</h1>`
-# nội dung hiển thị
+Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>Nội dung hiển thị của thẻ h1</h1>`
+# Nội dung hiển thị của thẻ h1
+
+Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html)
 
 
 **challenge3.1**
