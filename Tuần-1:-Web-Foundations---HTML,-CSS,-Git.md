@@ -142,7 +142,22 @@ Thử thách của bạn như sau:
 
 Bây giờ, bạn hãy mở source của file `index.html` và cùng với nhóm của mình thay đổi toàn bộ nội dung (**chữ, hình ảnh** nhưng không thay đổi cấu trúc mà chỉ bõ bớt những phần thừa). Nội dung mới phải là Tiếng Việt và giới thiệu về sản phẩm/dự án của các bạn. 
 
-Cách học nhanh nhất đó là đọc code của những người chuyên nghiệp, tìm cách chỉnh sửa nó, 
+Cách học nhanh nhất đó là đọc code của những người chuyên nghiệp, tìm cách chỉnh sửa nó, trong quá trình chỉnh sửa, bạn hãy sử dụng các tài liệu online ( [ví dụ ](https://vietjack.com/html/) ) để tìm hiểu xem ý nghĩa của từng thẻ html là gì. 
+
+
+Sau khi chỉnh sửa xong, lúc này bạn đã có 1 landing page mới với nội dung và hình ảnh mới và bạn sẽ đủ tự tin để có thể thay đổi bất kỳ nội dung nào trên landing page của mình. Bây giờ là lúc nhóm của bạn nộp lại bài này nhé. 
+
+**Submission1.5**
+
+
+- Tên nhóm:
+- Link Landing Page:
+
+   * <tên thành viên 1>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 2>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+   * <tên thành viên 3>:  <link> (ví dụ: Phạm Thuý Nga:  https://lambdademy.github.io/startbootstrap-new-age/ ) 
+
+***
 
 
 # 4. Học cách sử dụng CSS để thay đổi giao diện Landing Page
