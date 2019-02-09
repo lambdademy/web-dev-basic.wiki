@@ -191,4 +191,4 @@ Sau khi bạn có domain thì hãy gắn vào landing page của minh, đâ
 
 Sau đó, hãy chia sẻ lên Facebook và tag https://www.facebook.com/LambdaDemy/ vào nhé!
 
-Chúc bạn thành công và đừng quên set lịch Office Hours nhé!
+Chúc bạn thành công và đừng quên set lịch Office Hours (: 
