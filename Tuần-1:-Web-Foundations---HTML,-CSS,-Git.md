@@ -192,3 +192,27 @@ Sau khi bạn có domain thì hãy gắn vào landing page của minh, đâ
 Sau đó, hãy chia sẻ lên Facebook và tag https://www.facebook.com/LambdaDemy/ vào nhé!
 
 Chúc bạn thành công và đừng quên set lịch Office Hours (: 
+
+# Phụ lục: luyện tập để hoàn thiện kỹ năng về HTML và CSS
+
+Mục tiêu của tuần đầu tiên là giúp các bạn tiếp cận nhanh nhất, tuy nhiên để thực sự thành thục thì bạn sẽ cần rèn luyện thêm nếu có thời gian. Đây là mục không bắt buộc, dành cho những bạn có thể dành thêm thời gian. 
+
+## Những câu hỏi bạn cần trả lời. 
+
+Hãy tạo 1 Project github , sau đó, tạo 1 file tên là: `lambdademy.appendix.md`, và nội dung file là câu trả lời của bạn cho những câu hỏi bên dưới. 
+
+1. Tại sao chúng ta tách riêng HTML và CSS để làm gì?
+2. Classes và IDs trong css/html là gì và chúng khác nhau như thế nào?
+3. Elements là gì?
+4. Tags là gì?
+5. Attributes là gì ?
+6. Forms là gì?
+7. Thẻ div là gì?
+8. Selectors trong css là gì?
+9. Properties trong css là gì? 
+10. “query string” trên URL là gì? nó dùng để làm gì? 
+11. Sự khác biệt của “pixels” và “ems” là gì?
+12. CSS được thừa kế như thế nào? 
+13. 2 CSS attributes nào bạn có thể dùng để di chuyển các element trên 1 trang? 
+14. 3 cách để gắn CSS vào 1 file html là gì? 
+15. Framework Bootstrap là gì? tại sao nên sử dụng nó
