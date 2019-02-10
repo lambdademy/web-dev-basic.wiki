@@ -109,7 +109,7 @@ Tuy nhiên, LambdaDemy sẽ không dạy bạn các viết mã HTML hay từ
 Ví dụ: bên dưới là cách hiển thị của thẻ h1: `<h1>Nội dung hiển thị của thẻ h1</h1>`
 # Nội dung hiển thị của thẻ h1
 
-Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết về HTML hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html) . 
+Mục tiêu của LambdaDemy là làm sao để bạn có thể đi tới ngay vấn đề bạn có thể đạt được sử dụng HTML, những vấn chi tiết về HTML hơn bạn có thể [học tại đây](https://www.google.com/search?q=ho%CC%A3c+html) . Nếu bạn muốn học kỹ hơn thì có thể học ở đây: https://www.codecademy.com/learn/learn-html , tuy  việc này là không bắt buộc và bạn sẽ tiếp tục hoàn thiện kỹ năng HTML xuyên suốt khóa học, nhưng nó sẽ giúp bạn vượt qua nhiều trở ngại một cách dễ dàng hơn 
 
 
 **challenge1.4**
@@ -163,7 +163,7 @@ Sau khi chỉnh sửa xong, lúc này bạn đã có 1 landing page mới 
 
 Bây giờ là lúc bạn tìm hiểu về CSS [tại đây](https://developer.mozilla.org/vi/docs/Learn/Getting_started_with_the_web/CSS_basics) , sau đó hãy chỉnh sửa lại giao diện landing page của mình sử dụng css (bạn hãy tập trung vào sửa css, hạn chế chỉnh sửa html ở bài tập này nếu không thực sự cần thiết. 
 
-Như đã chia sẻ, tôi không tập trung vào việc diễn giải từng thuật ngữ của CSS vì tôi nghĩ Google làm điều này tốt hơn tôi. Khi tiếp cận 1 chủ đề mới, có thể bạn sẽ thấy khó hiểu, đó là bình thừong và hãy đặt câu hỏi trên Discord nhé. 
+Như đã chia sẻ, tôi không tập trung vào việc diễn giải từng thuật ngữ của CSS vì tôi nghĩ Google làm điều này tốt hơn tôi. Khi tiếp cận 1 chủ đề mới, có thể bạn sẽ thấy khó hiểu, đó là bình thừong và hãy đặt câu hỏi trên Discord nhé.  Nếu bạn muốn học kỹ hơn thì có thể học ở đây: https://www.codecademy.com/learn/learn-css , tuy  việc này là không bắt buộc nhưng sẽ giúp bạn vượt qua nhiều trở ngại một cách dễ dàng hơn.
 
 Sau khi hoàn thành xong việc chỉnh sửa landing page của mình sử dụng css, bây giờ là lúc nộp bài tập . Chỉ cần bạn nắm được thuần thục HTML và CSS (dự kiến trong vài tuần tập trung cao độ), sau đó bạn có thể xin thực tập tại 1 công ty nào đó để tích lũy thêm kinh nghiệm, lúc này bạn đã có thể apply vào khá nhiều vị trí công việc với mức lưong 6-10 triệu hoặc hơn tùy vào kinh nghiệm của bạn. ( [xem thêm](https://vn.indeed.com/jobs?q=Nh%C3%A2n+Vi%C3%AAn+C%E1%BA%AFt+HTML) )
 
