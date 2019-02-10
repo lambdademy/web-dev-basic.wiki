@@ -231,3 +231,12 @@ Hãy nhớ tới keywork *cheatsheet* khi cần tra cứu và ghi nhớ v
 
 - http://overapi.com/html
 - http://overapi.com/css
+
+## Học cách sử dụng Developer Tools (web inspector) 
+
+Đây là 1 công cụ cực kỳ hữu ích bạn nên tìm hiểu, đây là 1 số link bạn có thể sử dụng:
+- https://quantrimang.com/inspect-element-lam-the-nao-de-chinh-sua-tam-thoi-trang-web-bat-ky-126220
+- https://www.youtube.com/watch?v=wcFnnxfA70g
+- https://www.youtube.com/watch?v=x4q86IjJFag
+
+
