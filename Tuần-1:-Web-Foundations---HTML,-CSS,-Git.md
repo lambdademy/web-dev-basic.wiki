@@ -241,3 +241,19 @@ Hãy nhớ tới keywork *cheatsheet* khi cần tra cứu và ghi nhớ v
 - https://www.youtube.com/watch?v=x4q86IjJFag
 
 
+## Thử làm 1 trang html từ đầu
+
+Nếu bạn muốn 1 thử thách khó hơn, hãy thực hiện dự án nhỏ sau.
+
+Lựa chọn 1: Xây dựng trang chủ Google
+
+- Ví dụ: https://eugenefm.github.io/google-homepage/?search=&enter=Google+Search
+- Source code tham khảo: https://github.com/eugenefm/google-homepage
+
+Lựa chọn 2: Xây dựng trang kết quả tìm kiếm của Google
+
+- Ví dụ: https://flakari.github.io/google-results-page/
+- Source code tham khảo: https://github.com/Flakari/google-results-page
+
+Các bài tập trong phần phụ lục, bạn hãy submit vào channel [#submissions1](https://discord.gg/69nxCNr) để chia sẻ cho mọi người nhé!
+
