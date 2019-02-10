@@ -216,3 +216,18 @@ Hãy tạo 1 Project github , sau đó, tạo 1 file tên là: `lambdademy.ap
 13. 2 CSS attributes nào bạn có thể dùng để di chuyển các element trên 1 trang? 
 14. 3 cách để gắn CSS vào 1 file html là gì? 
 15. Framework Bootstrap là gì? tại sao nên sử dụng nó
+
+## Hiểu rõ hơn về Forms
+
+Đây là 1 chủ đề khá quan trọng bạn sẽ gặp nhiều trong tưong lai. Bạn hãy xem video này https://teamtreehouse.com/library/html/forms/inputs (10 phút) và tham khảo thêm tại đây nhé https://www.w3schools.com/html/html_forms.asp 
+
+## Hiểu rõ hơn về CSS Layout
+
+Cách xây dựng và sắp xếp bố cục sử dụng CSS là 1 chủ đề bạn sẽ gặp phải thừong ngày, bạn có thể học nó kỹ hơn tại đây: http://learnlayout.com/
+
+## Ghi nhớ và Tra cứu về HTML/CSS 
+
+Hãy nhớ tới keywork *cheatsheet* khi cần tra cứu và ghi nhớ về 1 chủ đề nào đó. Đây là cheatsheet dành cho HTML và CSS, bạn có thể in ra để có thể tra cứu nhanh hoặc đọc nó khi đi trên xe bus chẳng hạn. 
+
+- http://overapi.com/html
+- http://overapi.com/css
