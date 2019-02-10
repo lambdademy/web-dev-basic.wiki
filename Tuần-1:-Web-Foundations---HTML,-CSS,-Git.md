@@ -193,11 +193,11 @@ Sau đó, hãy chia sẻ lên Facebook và tag https://www.facebook.com/Lambd
 
 Chúc bạn thành công và đừng quên set lịch Office Hours (: 
 
-# Phụ lục: luyện tập để hoàn thiện kỹ năng về HTML và CSS
+# 1P. Phụ lục: luyện tập để hoàn thiện kỹ năng về HTML và CSS
 
 Mục tiêu của tuần đầu tiên là giúp các bạn tiếp cận nhanh nhất, tuy nhiên để thực sự thành thục thì bạn sẽ cần rèn luyện thêm nếu có thời gian. Đây là mục không bắt buộc, dành cho những bạn có thể dành thêm thời gian. 
 
-## Những câu hỏi bạn cần trả lời. 
+## 1P.1 Những câu hỏi bạn cần trả lời. 
 
 Hãy tạo 1 Project github , sau đó, tạo 1 file tên là: `lambdademy.appendix.md`, và nội dung file là câu trả lời của bạn cho những câu hỏi bên dưới. 
 
@@ -217,22 +217,22 @@ Hãy tạo 1 Project github , sau đó, tạo 1 file tên là: `lambdademy.ap
 14. 3 cách để gắn CSS vào 1 file html là gì? 
 15. Framework Bootstrap là gì? tại sao nên sử dụng nó
 
-## Hiểu rõ hơn về Forms
+## 1P.2 Hiểu rõ hơn về Forms
 
 Đây là 1 chủ đề khá quan trọng bạn sẽ gặp nhiều trong tưong lai. Bạn hãy xem video này https://teamtreehouse.com/library/html/forms/inputs (10 phút) và tham khảo thêm tại đây nhé https://www.w3schools.com/html/html_forms.asp 
 
-## Hiểu rõ hơn về CSS Layout
+## 1P.3 Hiểu rõ hơn về CSS Layout
 
 Cách xây dựng và sắp xếp bố cục sử dụng CSS là 1 chủ đề bạn sẽ gặp phải thừong ngày, bạn có thể học nó kỹ hơn tại đây: http://learnlayout.com/
 
-## Ghi nhớ và Tra cứu về HTML/CSS 
+## 1P.4 Ghi nhớ và Tra cứu về HTML/CSS 
 
 Hãy nhớ tới keywork *cheatsheet* khi cần tra cứu và ghi nhớ về 1 chủ đề nào đó. Đây là cheatsheet dành cho HTML và CSS, bạn có thể in ra để có thể tra cứu nhanh hoặc đọc nó khi đi trên xe bus chẳng hạn. 
 
 - http://overapi.com/html
 - http://overapi.com/css
 
-## Học cách sử dụng Developer Tools (web inspector) 
+## 1P.5 Học cách sử dụng Developer Tools (web inspector) 
 
 Đây là 1 công cụ cực kỳ hữu ích bạn nên tìm hiểu, đây là 1 số link bạn có thể sử dụng:
 - https://quantrimang.com/inspect-element-lam-the-nao-de-chinh-sua-tam-thoi-trang-web-bat-ky-126220
@@ -241,7 +241,7 @@ Hãy nhớ tới keywork *cheatsheet* khi cần tra cứu và ghi nhớ v
 - https://www.youtube.com/watch?v=x4q86IjJFag
 
 
-## Thử làm 1 trang html từ đầu
+## 1P.6 Thử làm 1 trang html từ đầu
 
 Nếu bạn muốn 1 thử thách khó hơn, hãy thực hiện dự án nhỏ sau.
 
