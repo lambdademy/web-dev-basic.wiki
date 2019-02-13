@@ -1,4 +1,4 @@
-Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào! Đây là bài học nặng nhất trong suốt khóa học, nhưng mà khi bạn đã nắm được, bạn có thể sử dụng cho cả phần đời còn lại, thế nên đừng bõ cuộc và hãy nhớ đặt câu hỏi nếu có thắc mắc tại [Discord ](https://discord.gg/qvnxYem) nhé!
+Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào! Đây là bài học nặng nhất trong suốt khóa học, nhưng mà khi bạn đã nắm được, bạn có thể sử dụng cho cả phần đời còn lại, thế nên đừng bõ cuộc và hãy nhớ đặt câu hỏi nếu có thắc mắc tại [Discord ](https://discord.gg/qvnxYem) nhé! Bạn nên nỗ lực hoàn thành bài này trong 1 tuần, chỉ 1 tuần cố gắng thì bạn sẽ cảm thấy cực kỳ `sung sướng & thõa mãn` ở phần còn lại, tuy nhiên nếu bạn cảm thấy trở ngại thì có thể hoàn thành trong 2 tuần cũng không sao và nhớ là hãy phối hợp với nhóm của mình nhé.
 
 [Javascript](https://www.google.com/search?q=Javascript+l%C3%A0+g%C3%AC&oq=Javascript+l%C3%A0+g%C3%AC&aqs=chrome..69i57j69i60.221j0j1&sourceid=chrome&ie=UTF-8) (JS) cùng với HTML/CSS là 3 ngôn ngữ lập trình chính tạo ra Web, bạn có thể không cần dùng để xây dựng 1 website tĩnh tuy nhiên như thế thì khá là chán. JS sẽ mang tới cho website của bạn nhiều trải nghiệm tuyệt vời cũng như giúp bạn có thể dễ dàng thay đổi nội dung và xây dựng những tính năng độc đáo. 
 
@@ -119,6 +119,15 @@ console.info('Đã hoàn thành bài tập!');
 ```
 
 Sau đó hãy submit link gif của bạn lên Discord
+
+
+# 2.7 Functions (hàm)
+
+# 2.8 Arrays 
+
+# 2.9 Loops
+
+# 2.10 Objects
 
 
 
