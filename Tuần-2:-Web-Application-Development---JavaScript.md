@@ -33,7 +33,7 @@ Sau đó hãy thực hiện những yêu cầu sau:
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 60px, nhưng 60 được tính toán ra bởi 4 và một toán tử gán.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 200px, nhưng 200 được tính toán ra bởi 50 và 3, toán tử nhân, và toán tử cộng gán.
 
-Sau đó nộp lại vào 
+Sau đó nộp lại vào channel [này](https://discord.gg/QDwkxBm)
 
 - Tên nhóm:
 - Tên của bạn: 
@@ -96,4 +96,9 @@ Bây giờ là bạn tìm hiểu về Conditionals, sử dụng tài liệu sau:
 
 - https://www.w3schools.com/js/js_if_else.asp
 - https://freetuts.net/lenh-kiem-tra-dieu-kien-if-else-trong-javascript-267.html
+- https://toidicode.com/cau-lenh-dieu-kien-trong-javascript-86.html
 
+
+**Submissions 2.5**
+
+Bạn hãy vào link sau: https://repl.it/@FountainheadLe/DarkgreySurprisedDos và fork ra 1 phiên bản của mình, sau đó thực hiện yêu cầu được ghi trong file `scripts.js`. Sau đó submit vào trong channel [này](https://discord.gg/QDwkxBm) nhé
