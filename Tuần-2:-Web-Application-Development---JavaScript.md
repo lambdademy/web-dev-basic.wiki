@@ -79,4 +79,21 @@ Strings đơn giả là chỉ là 1 hoặc 1 đoạn ký tự (text), trong quá
 
 Hãy cố gắng bấm vào button `Tryit` xem học kỹ hơn về chủ đề này nhé. 
 
-# 2.5 
+# 2.5 Conditionals (Điều kiện) 
+
+Đến lúc này, bạn đã học được cách yêu cầu máy tính thực hiện các tính toán, thế nhưng sẽ hữu dụng hơn nữa khi bạn học được cách dạy cho máy tính ra quyết định. Bây giờ là lúc để chúng ta tìm hiểu vấn đề này, tuy nhiên bạn cần chắc chắn rằng bạn nắm được 2 số chủ đề sau:
+
+**So sánh (Comparisons)**
+
+- https://developer.mozilla.org/vi/docs/Web/JavaScript/Guide/Expressions_and_Operators#To%C3%A1n_t%E1%BB%AD_so_s%C3%A1nh
+- http://javascript.info/comparison
+
+**Các phép toán Logic (Logical operators)**
+
+- https://vietjack.com/javascript/toan_tu_trong_javascript.jsp
+
+Bây giờ là bạn tìm hiểu về Conditionals, sử dụng tài liệu sau:
+
+- https://www.w3schools.com/js/js_if_else.asp
+- https://freetuts.net/lenh-kiem-tra-dieu-kien-if-else-trong-javascript-267.html
+
