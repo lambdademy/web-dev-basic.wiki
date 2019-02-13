@@ -12,6 +12,7 @@ https://repl.it/@FountainheadLe/SparklingRubberyVerification và Fork về Repl.
 Sau đó hãy thực hiện những yêu cầu sau: 
 
 - 2.1.A
+
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp vẫn là 50px, nhưng 50 được tính toán ra bởi hai số 43 và 7 và một toán tử số học.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao của chiếc hộp là 75px, nhưng 75 được tính toán ra bởi hai số 25 và 3 và một toán tử số học.
 
