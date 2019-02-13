@@ -2,9 +2,13 @@ Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào!
 
 [Javascript](https://www.google.com/search?q=Javascript+l%C3%A0+g%C3%AC&oq=Javascript+l%C3%A0+g%C3%AC&aqs=chrome..69i57j69i60.221j0j1&sourceid=chrome&ie=UTF-8) (JS) cùng với HTML/CSS là 3 ngôn ngữ lập trình chính tạo ra Web, bạn có thể không cần dùng để xây dựng 1 website tĩnh tuy nhiên như thế thì khá là chán. JS sẽ mang tới cho website của bạn nhiều trải nghiệm tuyệt vời cũng như giúp bạn có thể dễ dàng thay đổi nội dung và xây dựng những tính năng độc đáo. 
 
+
+# 2.1 Numbers
+
+Những con số chính là thành phần cơ bản nhất trong logic của lập trình, đây là chủ đề gần như chắc chắn rằng bạn cần nắm rõ để có thể thành thục 1 ngôn ngữ lập trình. Tuy nhiên, nó không quá phức tạp như bạn nghĩ, hãy cùng bắt đầu tìm hiểu nhé.
+
 Cũng như bài 1, tôi sẽ không tập trung vào diễn giải từng chi tiết trong JS mà tôi muốn các bạn sẽ tiếp cận nó 1 cách nhanh chóng nhất dù bạn chưa bao giờ lập trình hay thậm chí là viết 1 công thức Excel. Thử thách đầu tiên của bạn chính là đọc bài sau: https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math , sau đó làm bài tập [này](https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math#H%E1%BB%8Dc_ch%E1%BB%A7_%C4%91%E1%BB%99ng_%C4%91%E1%BB%8Bnh_c%E1%BB%A1_c%E1%BB%A7a_h%E1%BB%99p_canvas). 
 
-# 2.1 Numbers 
 
 **Submission 2.1** 
 
@@ -44,3 +48,5 @@ Nội dung nghiên cứu thêm cho mục 2.1:
 
 
 # 2.2 Variables 
+
+Biến là nơi để bạn lưu trữ thông tin trong khi code, cũng giống như khi bạn tính toán trên Excel dữ liệu được lưu trữ trên những ô ([cell](https://www.thuthuattinhoc.org/cac-loai-dia-chi-trong-excel/)). Khác với trên excel là các ô nhớ được khai báo sẵn (ví dụ: A1, B5, C10...) thì trong JS bạn muốn sử dụng 1 biến nào đó thì bạn cần khai báo cho máy tính (ví dụ: `var x = 50` ở bài tập phía trên, x là biến, `var` là cú pháp khai báo. JS hiện tại bạn có thể khai báo biến bằng `let` và `const` tuy nhiên bạn chưa cần quan tâm lắm vào lúc này. 
