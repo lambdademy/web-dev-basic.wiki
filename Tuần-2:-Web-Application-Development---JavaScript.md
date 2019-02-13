@@ -102,3 +102,24 @@ Bây giờ là bạn tìm hiểu về Conditionals, sử dụng tài liệu sau:
 **Submissions 2.5**
 
 Bạn hãy vào link sau: https://repl.it/@FountainheadLe/DarkgreySurprisedDos và fork ra 1 phiên bản của mình, sau đó thực hiện yêu cầu được ghi trong file `scripts.js`. Sau đó submit vào trong channel [này](https://discord.gg/QDwkxBm) nhé
+
+
+**Submissions 2.6**
+
+Nếu bạn nào chưa làm quen với Developer Tools, thì bây giờ là lúc . Hãy xem qua video này trước nhé: https://www.youtube.com/watch?v=2Jts0C6Zv08 
+
+Sau đó, bạn hãy cài phần mềm này: http://recordit.co/ và record 1 đoạn gif ngắn ghi lại thao tác bạn chạy những dòng lệnh sau trên dev tool nhé:
+
+```
+console.log("Hello, I am a %s string", "<thay tên của bạn>");
+console.log('%c Chúc bạn 1 ngày vui vẻ :)', 'font-size: 15px; background: gold;');
+console.assert(1 === 2, "Sai rồi");
+console.assert(2 === 2, "Không báo lỗi");
+console.info('Đã hoàn thành bài tập!');
+```
+
+
+
+
+
+```
