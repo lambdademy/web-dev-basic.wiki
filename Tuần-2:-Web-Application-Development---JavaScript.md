@@ -3,7 +3,7 @@ Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào!
 [Javascript](https://www.google.com/search?q=Javascript+l%C3%A0+g%C3%AC&oq=Javascript+l%C3%A0+g%C3%AC&aqs=chrome..69i57j69i60.221j0j1&sourceid=chrome&ie=UTF-8) (JS) cùng với HTML/CSS là 3 ngôn ngữ lập trình chính tạo ra Web, bạn có thể không cần dùng để xây dựng 1 website tĩnh tuy nhiên như thế thì khá là chán. JS sẽ mang tới cho website của bạn nhiều trải nghiệm tuyệt vời cũng như giúp bạn có thể dễ dàng thay đổi nội dung và xây dựng những tính năng độc đáo. 
 
 
-# 2.1 Numbers
+# 2.1 Numbers (Số)
 
 Những con số chính là thành phần cơ bản nhất trong logic của lập trình, đây là chủ đề gần như chắc chắn rằng bạn cần nắm rõ để có thể thành thục 1 ngôn ngữ lập trình. Tuy nhiên, nó không quá phức tạp như bạn nghĩ, hãy cùng bắt đầu tìm hiểu nhé.
 
@@ -47,8 +47,27 @@ Nội dung nghiên cứu thêm cho mục 2.1:
 - https://www.w3schools.com/js/js_arithmetic.asp
 
 
-# 2.2 Variables 
+# 2.2 Variables (Biến) 
 
 Biến là nơi để bạn lưu trữ thông tin trong khi code, cũng giống như khi bạn tính toán trên Excel dữ liệu được lưu trữ trên những ô ([cell](https://www.thuthuattinhoc.org/cac-loai-dia-chi-trong-excel/)). Khác với trên excel là các ô nhớ được khai báo sẵn (ví dụ: A1, B5, C10...) thì trong JS bạn muốn sử dụng 1 biến nào đó thì bạn cần khai báo cho máy tính (ví dụ: `var x = 50` ở bài tập phía trên, x là biến, `var` là cú pháp khai báo. JS hiện tại bạn có thể khai báo biến bằng `let` và `const` thay thế cho `var`. 
 
 Để hiểu hơn thì bạn hãy tham khảo ở link này: http://javascript.info/variables (tham khảo thêm bằng [tiếng Việt](https://www.google.com/search?ei=PRFkXJORMcfT-QbvnoeIDA&q=bi%E1%BA%BFn+trong+javascript&oq=bi%E1%BA%BFn+trong+javascript&gs_l=psy-ab.3..0j0i22i30l7.3535.4802..4920...0.0..0.412.1317.2j2j1j1j1......0....1..gws-wiz.......0i71.VDQMokn1uZY))  
+
+
+
+**Submission 2.2** 
+
+Bạn hãy trở lời ngắn gọn những câu hỏi bên dưới và submit nhé:
+
+- 3 cách để khai báo 1 biến trong JS là gì? 
+- Quy tắc đặt tên biến như thế nào? 
+
+# 2.3 Data Types (Kiểu dữ liệu)
+
+Biến có thể là số (Numbers), cũng có thể là chuỗi (Strings), JS có 7 kiểu dữ liệu cơ bản nhất bạn có thể tìm hiểu tại đây: 
+
+- http://javascript.info/types
+- https://techmaster.vn/posts/35025/tim-hieu-cac-kieu-du-lieu-trong-javascript
+
+
+# 2.4 Strings (Chuỗi) 
