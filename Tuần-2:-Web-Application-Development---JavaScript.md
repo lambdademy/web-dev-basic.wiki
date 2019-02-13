@@ -4,6 +4,8 @@ Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào!
 
 Cũng như bài 1, tôi sẽ không tập trung vào diễn giải từng chi tiết trong JS mà tôi muốn các bạn sẽ tiếp cận nó 1 cách nhanh chóng nhất dù bạn chưa bao giờ lập trình hay thậm chí là viết 1 công thức Excel. Thử thách đầu tiên của bạn chính là đọc bài sau: https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math , sau đó làm bài tập [này](https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math#H%E1%BB%8Dc_ch%E1%BB%A7_%C4%91%E1%BB%99ng_%C4%91%E1%BB%8Bnh_c%E1%BB%A1_c%E1%BB%A7a_h%E1%BB%99p_canvas). 
 
+# 2.1 Numbers 
+
 **Submission 2.1** 
 
 Bạn hãy vào link sau: 
@@ -39,3 +41,6 @@ Sau đó nộp lại vào
 Nội dung nghiên cứu thêm cho mục 2.1:
 - https://www.w3schools.com/js/js_numbers.asp
 - https://www.w3schools.com/js/js_arithmetic.asp
+
+
+# 2.2 Variables 
