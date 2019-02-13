@@ -18,13 +18,13 @@ Sau đó hãy thực hiện những yêu cầu sau:
 
 **2.1.B** 
 
- * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp là 250px, nhưng 250 được tính toán bởi hai số và một toán tử chia lấy dư (modulo).
- * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 150px, nhưng 150 được tính toán ra bởi ba số và toán tử trừ và chia.
+ * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp là 75px, nhưng 75 được tính toán bởi hai số và một toán tử chia lấy dư (modulo).
+ * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 35px, nhưng 35 được tính toán ra bởi ba số và toán tử trừ và chia.
 
 
 **2.1.C**
 
- * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 200px, nhưng 200 được tính toán ra bởi 4 và một toán tử gán.
+ * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 60px, nhưng 60 được tính toán ra bởi 4 và một toán tử gán.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 200px, nhưng 200 được tính toán ra bởi 50 và 3, toán tử nhân, và toán tử cộng gán.
 
 Sau đó nộp lại vào 
