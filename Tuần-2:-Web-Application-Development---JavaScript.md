@@ -1,1 +1,33 @@
-To be updated
+Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào!
+
+[Javascript](https://www.google.com/search?q=Javascript+l%C3%A0+g%C3%AC&oq=Javascript+l%C3%A0+g%C3%AC&aqs=chrome..69i57j69i60.221j0j1&sourceid=chrome&ie=UTF-8) (JS) cùng với HTML/CSS là 3 ngôn ngữ lập trình chính tạo ra Web, bạn có thể không cần dùng để xây dựng 1 website tĩnh tuy nhiên như thế thì khá là chán. JS sẽ mang tới cho website của bạn nhiều trải nghiệm tuyệt vời cũng như giúp bạn có thể dễ dàng thay đổi nội dung và xây dựng những tính năng độc đáo. 
+
+Cũng như bài 1, tôi sẽ không tập trung vào diễn giải từng chi tiết trong JS mà tôi muốn các bạn sẽ tiếp cận nó 1 cách nhanh chóng nhất dù bạn chưa bao giờ lập trình hay thậm chí là viết 1 công thức Excel. Thử thách đầu tiên của bạn chính là đọc bài sau: https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math , sau đó làm bài tập [này](https://developer.mozilla.org/vi/docs/Learn/JavaScript/First_steps/Math#H%E1%BB%8Dc_ch%E1%BB%A7_%C4%91%E1%BB%99ng_%C4%91%E1%BB%8Bnh_c%E1%BB%A1_c%E1%BB%A7a_h%E1%BB%99p_canvas). 
+
+**Submission 2.1** 
+
+Bạn hãy vào link sau: 
+https://repl.it/@FountainheadLe/SparklingRubberyVerification và Fork về Repl.it của mình. 
+
+Sau đó hãy thực hiện những yêu cầu sau: 
+
+- 2.1.A
+ * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp vẫn là 50px, nhưng 50 được tính toán ra bởi hai số 43 và 7 và một toán tử số học.
+ * Thay đổi dòng tính toán giá trị của y sao cho chiều cao của chiếc hộp là 75px, nhưng 75 được tính toán ra bởi hai số 25 và 3 và một toán tử số học.
+
+- 2.1.B
+
+ * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp là 250px, nhưng 250 được tính toán bởi hai số và một toán tử chia lấy dư (modulo).
+ * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 150px, nhưng 150 được tính toán ra bởi ba số và toán tử trừ và chia.
+
+
+- 2.1.B
+
+ * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 200px, nhưng 200 được tính toán ra bởi 4 và một toán tử gán.
+ * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 200px, nhưng 200 được tính toán ra bởi 50 và 3, toán tử nhân, và toán tử cộng gán.
+
+
+
+- Tên nhóm:
+- Tên của bạn: 
+- Link Rep.it 
