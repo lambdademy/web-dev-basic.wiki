@@ -27,7 +27,7 @@ Sau đó hãy thực hiện những yêu cầu sau:
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 200px, nhưng 200 được tính toán ra bởi 4 và một toán tử gán.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 200px, nhưng 200 được tính toán ra bởi 50 và 3, toán tử nhân, và toán tử cộng gán.
 
-
+Sau đó nộp lại vào 
 
 - Tên nhóm:
 - Tên của bạn: 
