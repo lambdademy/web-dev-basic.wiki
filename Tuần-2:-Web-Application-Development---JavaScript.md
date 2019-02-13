@@ -1,4 +1,4 @@
-Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào!
+Bây giờ chúng ta sẽ bắt đầu lên thuyền ra khơi nào! Đây là bài học nặng nhất trong suốt khóa học, nhưng mà khi bạn đã nắm được, bạn có thể sử dụng cho cả phần đời còn lại, thế nên đừng bõ cuộc và hãy nhớ đặt câu hỏi nếu có thắc mắc tại [Discord ](https://discord.gg/qvnxYem) nhé!
 
 [Javascript](https://www.google.com/search?q=Javascript+l%C3%A0+g%C3%AC&oq=Javascript+l%C3%A0+g%C3%AC&aqs=chrome..69i57j69i60.221j0j1&sourceid=chrome&ie=UTF-8) (JS) cùng với HTML/CSS là 3 ngôn ngữ lập trình chính tạo ra Web, bạn có thể không cần dùng để xây dựng 1 website tĩnh tuy nhiên như thế thì khá là chán. JS sẽ mang tới cho website của bạn nhiều trải nghiệm tuyệt vời cũng như giúp bạn có thể dễ dàng thay đổi nội dung và xây dựng những tính năng độc đáo. 
 
@@ -70,4 +70,13 @@ Biến có thể là số (Numbers), cũng có thể là chuỗi (Strings), JS c
 - https://techmaster.vn/posts/35025/tim-hieu-cac-kieu-du-lieu-trong-javascript
 
 
-# 2.4 Strings (Chuỗi) 
+# 2.4 Strings (Chuỗi)
+
+Strings đơn giả là chỉ là 1 hoặc 1 đoạn ký tự (text), trong quá trình xây dựng web, bạn sẽ thường xuyên làm việc với chuỗi đấy. Hãy bắt đầu tìm hiểu về nó trong 2 bài học sau:
+
+- https://www.w3schools.com/js/js_strings.asp
+- https://www.w3schools.com/js/js_string_methods.asp 
+
+Hãy cố gắng bấm vào button `Tryit` xem học kỹ hơn về chủ đề này nhé. 
+
+# 2.5 
