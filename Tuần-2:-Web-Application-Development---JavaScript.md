@@ -49,4 +49,6 @@ Nội dung nghiên cứu thêm cho mục 2.1:
 
 # 2.2 Variables 
 
-Biến là nơi để bạn lưu trữ thông tin trong khi code, cũng giống như khi bạn tính toán trên Excel dữ liệu được lưu trữ trên những ô ([cell](https://www.thuthuattinhoc.org/cac-loai-dia-chi-trong-excel/)). Khác với trên excel là các ô nhớ được khai báo sẵn (ví dụ: A1, B5, C10...) thì trong JS bạn muốn sử dụng 1 biến nào đó thì bạn cần khai báo cho máy tính (ví dụ: `var x = 50` ở bài tập phía trên, x là biến, `var` là cú pháp khai báo. JS hiện tại bạn có thể khai báo biến bằng `let` và `const` tuy nhiên bạn chưa cần quan tâm lắm vào lúc này. 
+Biến là nơi để bạn lưu trữ thông tin trong khi code, cũng giống như khi bạn tính toán trên Excel dữ liệu được lưu trữ trên những ô ([cell](https://www.thuthuattinhoc.org/cac-loai-dia-chi-trong-excel/)). Khác với trên excel là các ô nhớ được khai báo sẵn (ví dụ: A1, B5, C10...) thì trong JS bạn muốn sử dụng 1 biến nào đó thì bạn cần khai báo cho máy tính (ví dụ: `var x = 50` ở bài tập phía trên, x là biến, `var` là cú pháp khai báo. JS hiện tại bạn có thể khai báo biến bằng `let` và `const` thay thế cho `var`. 
+
+Để hiểu hơn thì bạn hãy tham khảo ở link này: http://javascript.info/variables (tham khảo thêm bằng [tiếng Việt](https://www.google.com/search?ei=PRFkXJORMcfT-QbvnoeIDA&q=bi%E1%BA%BFn+trong+javascript&oq=bi%E1%BA%BFn+trong+javascript&gs_l=psy-ab.3..0j0i22i30l7.3535.4802..4920...0.0..0.412.1317.2j2j1j1j1......0....1..gws-wiz.......0i71.VDQMokn1uZY))  
