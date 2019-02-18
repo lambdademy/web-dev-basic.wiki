@@ -17,18 +17,18 @@ https://repl.it/@FountainheadLe/SparklingRubberyVerification và Fork về Repl.
 
 Sau đó hãy thực hiện những yêu cầu sau: 
 
-**2.1.A** 
+**2.1.A** trong hàm `drawCanvas1` (file scripts.js)
 
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp vẫn là 50px, nhưng 50 được tính toán ra bởi hai số 43 và 7 và một toán tử số học.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao của chiếc hộp là 75px, nhưng 75 được tính toán ra bởi hai số 25 và 3 và một toán tử số học.
 
-**2.1.B** 
+**2.1.B** trong hàm `drawCanvas2` (file scripts.js)
 
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng của chiếc hộp là 75px, nhưng 75 được tính toán bởi hai số và một toán tử chia lấy dư (modulo).
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 35px, nhưng 35 được tính toán ra bởi ba số và toán tử trừ và chia.
 
 
-**2.1.C**
+**2.1.C** trong hàm `drawCanvas3` (file scripts.js)
 
  * Thay đổi dòng tính toán giá trị của x sao cho chiều rộng là 60px, nhưng 60 được tính toán ra bởi 4 và một toán tử gán.
  * Thay đổi dòng tính toán giá trị của y sao cho chiều cao là 200px, nhưng 200 được tính toán ra bởi 50 và 3, toán tử nhân, và toán tử cộng gán.
