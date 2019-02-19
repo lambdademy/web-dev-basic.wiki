@@ -158,12 +158,14 @@ Bạn hãy vào link sau và fork ra project của mình: https://repl.it/@Fount
 - hàm `firstWord( sentence )`, khi user nhập vào 1 câu, ví dụ: `Phương rất vui tính`, thì sẽ trả về từ `Phương` 
 - hàm `countDown(n)`, khi user nhập vào 1 số tự nhiên ( >0 )  thì sẽ in ra màn hình console của Developer Tool countdown từ n tới 0 . Ví dụ: nêu user nhập vào là 5, thì kết quả in ra trên console là
 
-```5
+```
+5
 4
 3
 2
 1
-0```
+0
+```
 
 
 
