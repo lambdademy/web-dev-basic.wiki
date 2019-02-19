@@ -190,17 +190,17 @@ Bạn hãy tham khảo về loops ở các link sau:
 - http://javascript.info/while-for
 
 
-**Submissions 2.7**
+**Submissions 2.9**
 
 Bạn hãy tạo 1 project trên Repl.it và thực hiện theo yêu cầu sau:
 
-2.7.1 Tạo file `index.html` và viết nội dung trả lời của bạn vào đây bằng tiếng Việt (cả bao gồm giải thích lý do tại sao)
+2.9.1 Tạo file `index.html` và viết nội dung trả lời của bạn vào đây bằng tiếng Việt (cả bao gồm giải thích lý do tại sao)
 
 - http://javascript.info/task/loop-last-value 
 - http://javascript.info/task/which-value-while
 - http://javascript.info/task/which-value-for 
 
-2.7.2 Thực hiện 3 tasks sau và lưu vào file `scripts.html` , lưu ý nhớ include file này vào `index.html` để có thể chạy được
+2.9.2 Thực hiện 3 tasks sau và lưu vào file `scripts.html` , lưu ý nhớ include file này vào `index.html` để có thể chạy được
 
 - http://javascript.info/task/for-even
 - http://javascript.info/task/replace-for-while
