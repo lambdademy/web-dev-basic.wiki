@@ -167,8 +167,7 @@ Bạn hãy vào link sau và fork ra project của mình: https://repl.it/@Fount
 0
 ```
 
-
-
+Sau đó submit link replit của bạn lên Discord (https://discord.gg/QDwkxBm)  nhé! 
 
 
 # 2.8 Arrays 
