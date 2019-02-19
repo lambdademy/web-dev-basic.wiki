@@ -210,7 +210,20 @@ Sau đó submit lên Discord link hoàn thành của bạn.
 
 
 
-# 2.10 Objects
+# 2.10 Bài tập nào
+
+Bây giờ, hãy bắt đầu thực hiện các bài tập sau nhé, không quá khó đâu, nhưng sẽ thú vị đấy, với mỗi bài tập bạn hãy tạo 1 project repl.it riêng và submit lên Discord khi hoàn thành từng project nhé! 
+
+2.10.1 Xây dựng đồng hồ bằng css và js:  https://medium.com/@murkrage/javascript-30-day-2-css-js-clock-ae539f10a9f9
+
+2.10.2 Xây dựng Flex Panels Image Gallery: https://medium.com/@murkrage/javascript-30-day-5-flex-panels-image-gallery-d97bd69ec14d  (video hướng dẫn  https://www.youtube.com/watch?v=ZN1nZQgRnmU, tham khảo thêm: https://codepen.io/jmsmrgn/pen/dvvyxE ) 
+
+2.10.3 (Optional) https://www.youtube.com/watch?v=xkzDaKwinA8 
+
+2.10.4 (Optional) https://www.youtube.com/watch?v=yx-HYerClEA 
+
+2.10.5 (Optional) https://www.youtube.com/watch?v=LAaf7-WuJJQ 
+
 
 
 
