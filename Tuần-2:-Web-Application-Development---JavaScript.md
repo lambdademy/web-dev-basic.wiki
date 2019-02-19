@@ -148,7 +148,7 @@ Nếu có thời gian, bạn hãy xem thêm những link sau:
 Nếu có gì khó hiểu thì hãy hỏi ngay trên Discord nhé. 
 
 
-**Submissions 2.6**
+**Submissions 2.7**
 
 Bạn hãy vào link sau và fork ra project của mình: https://repl.it/@FountainheadLe/function-js 
 
@@ -170,9 +170,45 @@ Bạn hãy vào link sau và fork ra project của mình: https://repl.it/@Fount
 Sau đó submit link replit của bạn lên Discord (https://discord.gg/QDwkxBm)  nhé! 
 
 
-# 2.8 Arrays 
+# 2.8 Arrays (Mảng)
 
-# 2.9 Loops
+Bây giờ thì bạn đã biết về số và chuỗi, nhưng để lưu và tính toán 1 dãy số (ví dụ 100 con số khác nhau) thì chúng ta cần biết về Arrays (Mảng) .
+
+Bạn hãy tham khảo những link sau:
+- https://www.w3schools.com/js/js_arrays.asp
+- https://www.w3schools.com/js/js_array_methods.asp
+- (Tiếng Việt) https://completejavascript.com/javascript-array-co-ban/ 
+
+
+# 2.9 Loops (Lặp)
+
+Có 1 điều mà máy tính làm giỏi hơn con người, đó là nó có thể làm lặp đi lặp lại hàng tỉ tỉ lần 1 việc mà không biết mệt, nhưng những thế nó lại làm rất nhanh. Đây là điều có vẻ bình thường đối với những người đã biết nhưng  khá là kỳ diệu. 
+
+Bạn hãy tham khảo về loops ở các link sau:
+
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Looping_code 
+- http://javascript.info/while-for
+
+
+**Submissions 2.7**
+
+Bạn hãy tạo 1 project trên Repl.it và thực hiện theo yêu cầu sau:
+
+2.7.1 Tạo file `index.html` và viết nội dung trả lời của bạn vào đây bằng tiếng Việt (cả bao gồm giải thích lý do tại sao)
+
+- http://javascript.info/task/loop-last-value 
+- http://javascript.info/task/which-value-while
+- http://javascript.info/task/which-value-for 
+
+2.7.2 Thực hiện 3 tasks sau và lưu vào file `scripts.html` , lưu ý nhớ include file này vào `index.html` để có thể chạy được
+
+- http://javascript.info/task/for-even
+- http://javascript.info/task/replace-for-while
+- http://javascript.info/task/repeat-until-correct
+
+Sau đó submit lên Discord link hoàn thành của bạn. 
+
+
 
 # 2.10 Objects
 
