@@ -123,6 +123,16 @@ Sau đó hãy submit link gif của bạn lên Discord
 
 # 2.7 Functions (hàm)
 
+Wow, đến phần hấp dẫn rồi đây. Bây giờ hãy tưởng tượng bạn có 3 dòng code sau:
+
+```
+let a = 10; // độ dài của 1 cạnh hình vuông
+let S = 0; // tên biến để lưu trữ diện tích 
+
+S = a * a
+
+```
+
 # 2.8 Arrays 
 
 # 2.9 Loops
