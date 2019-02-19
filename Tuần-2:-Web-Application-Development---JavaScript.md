@@ -130,8 +130,44 @@ let a = 10; // độ dài của 1 cạnh hình vuông
 let S = 0; // tên biến để lưu trữ diện tích 
 
 S = a * a
-
 ```
+
+Đoạn code trên dùng để tính diện tích S của hình vuông có cạnh là a, không có gì là khó hiểu phải không nhỉ. Tuy nhiên, vấn đề ở đây là không lẽ lần nào để tính diện tích, chúng ta đều phải khai báo biến a, S, rồi phải nhớ lại công thức tính diện tích v.v... Đây chính là lúc vai trò của hàm (Function) trở nên quan trọng. 
+
+Bây giờ, bạn hãy tìm hiểu về hàm ở các link sau:
+
+- http://javascript.info/function-basics 
+- https://freetuts.net/ham-va-tao-ham-function-trong-javascript-274.html ( tiếng Việt) 
+
+Nếu có thời gian, bạn hãy xem thêm những link sau:
+
+- http://javascript.info/function-expressions-arrows
+- https://developer.mozilla.org/vi/docs/Learn/JavaScript/Building_blocks/Functions 
+- https://kipalog.com/posts/Goi-ham-trong-javascript 
+
+Nếu có gì khó hiểu thì hãy hỏi ngay trên Discord nhé. 
+
+
+**Submissions 2.6**
+
+Bạn hãy vào link sau và fork ra project của mình: https://repl.it/@FountainheadLe/function-js 
+
+Ở đây đã có sẵn 1 hàm là `add18`, bây giờ bạn hãy bổ sung những hàm sau:
+
+- hàm `multiply (a,b)`, khi nhận vào 2 số a và b thì sẽ trả về kết quả a * b
+- hàm `firstWord( sentence )`, khi user nhập vào 1 câu, ví dụ: `Phương rất vui tính`, thì sẽ trả về từ `Phương` 
+- hàm `countDown(n)`, khi user nhập vào 1 số tự nhiên ( >0 )  thì sẽ in ra màn hình console của Developer Tool countdown từ n tới 0 . Ví dụ: nêu user nhập vào là 5, thì kết quả in ra trên console là
+
+```5
+4
+3
+2
+1
+0```
+
+
+
+
 
 # 2.8 Arrays 
 
