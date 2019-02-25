@@ -200,9 +200,9 @@ Bạn hãy tạo 1 project trên Repl.it và thực hiện theo yêu cầu sau:
 - http://javascript.info/task/which-value-while
 - http://javascript.info/task/which-value-for 
 
-2.9.2 Thực hiện 3 tasks sau và lưu vào file `scripts.html` , lưu ý nhớ include file này vào `index.html` để có thể chạy được
+2.9.2 Thực hiện  tasks sau và lưu vào file `scripts.html` , lưu ý nhớ include file này vào `index.html` để có thể chạy được
 
-- http://javascript.info/task/for-even
+- http://javascript.info/task/hello-object
 - http://javascript.info/task/replace-for-while
 - http://javascript.info/task/repeat-until-correct
 
@@ -223,6 +223,8 @@ Bây giờ, hãy bắt đầu thực hiện các bài tập sau nhé, không qu�
 2.10.4 (Optional) https://www.youtube.com/watch?v=yx-HYerClEA 
 
 2.10.5 (Optional) https://www.youtube.com/watch?v=LAaf7-WuJJQ 
+
+Nếu bạn thấy chưa đủ phê, hãy vào link sau nhé: https://www.codewars.com/?language=javascript
 
 
 
