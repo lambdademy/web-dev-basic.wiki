@@ -10,7 +10,7 @@ Hầu hết những phần bạn học trước dùng những kiểu dữ liệu
 
 
 
-**Submissions 3.1 **
+**Submissions 3.1**
 
 Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn hãy tạo 1 file js với tên gọi tương ứng, lưu ý cần viết comment cho các dòng lệnh quan trọng bằng tiếng Việt. 
 
@@ -22,14 +22,14 @@ Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn h
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
-**Submissions 3.2 **
+**Submissions 3.2**
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=HB1ZC7czKRs (~ 25 phút) . 
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
 
-**Submissions 3.3 **
+**Submissions 3.3**
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=QNmRfyNg1lw (~ 10 phút) . 
 
