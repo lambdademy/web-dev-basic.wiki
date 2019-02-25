@@ -20,4 +20,18 @@ Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn h
 - `3.1.4.js` http://javascript.info/task/sum-object
 - `3.1.5.js` http://javascript.info/task/multiply-numeric
 
+Sau đó submit lên https://discord.gg/hKz2eNN
+
+**Submissions 3.2 **
+
+Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=HB1ZC7czKRs (~ 25 phút) . 
+
+Sau đó submit lên https://discord.gg/hKz2eNN
+
+
+**Submissions 3.3 **
+
+Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=QNmRfyNg1lw (~ 10 phút) . 
+
+Sau đó submit lên https://discord.gg/hKz2eNN
 
