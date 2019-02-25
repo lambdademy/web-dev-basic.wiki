@@ -14,10 +14,10 @@ Hầu hết những phần bạn học trước dùng những kiểu dữ liệu
 
 Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn hãy tạo 1 file js với tên gọi tương ứng, lưu ý cần viết comment cho các dòng lệnh quan trọng bằng tiếng Việt. 
 
-`3.1.1.js` http://javascript.info/task/hello-object
-`3.1.2.js` http://javascript.info/task/is-empty
-`3.1.3.js` http://javascript.info/task/const-object
-`3.1.4.js` http://javascript.info/task/sum-object
-`3.1.5.js` http://javascript.info/task/multiply-numeric
+- `3.1.1.js` http://javascript.info/task/hello-object
+- `3.1.2.js` http://javascript.info/task/is-empty
+- `3.1.3.js` http://javascript.info/task/const-object
+- `3.1.4.js` http://javascript.info/task/sum-object
+- `3.1.5.js` http://javascript.info/task/multiply-numeric
 
 
