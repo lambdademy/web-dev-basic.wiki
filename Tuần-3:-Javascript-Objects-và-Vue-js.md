@@ -22,14 +22,14 @@ Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn h
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
-**Submissions 3.2**
+**Submissions 3.1.2**
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=HB1ZC7czKRs (~ 25 phút) . 
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
 
-**Submissions 3.3**
+**Submissions 3.1.3**
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=QNmRfyNg1lw (~ 10 phút) . 
 
@@ -52,4 +52,19 @@ Nếu bạn muốn đọc kỹ hơn thì hay xem tại web của Vue Js:
 - (Tiếng Việt) https://vi.vuejs.org/v2/guide/#
 - (Tiếng Anh) https://vuejs.org/v2/guide/#
 
+
+**Submissions 3.2.1**
+
+Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của bài viết sau để tạo Todo List app đơn giản: 
+https://medium.com/@bensigo/getting-started-with-vue-js-2-0-building-a-simple-todo-list-app-12c5cd5f627c
+
+**Submissions 3.2.2**
+
+Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của bài viết sau để tạo Todo List app phức tạp hơn 1 xíu. 
+https://medium.com/@vince_umo_34593/vue-js-101-todo-pwa-tutorial-ea96eb4e64b1
+
+> Lưu ý: bạn không cần thực hiện phần `Bonus — Offline Progressive Web App (PWA)` trở đi. 
+
+
+Sau đó submit lên https://discord.gg/hKz2eNN
 
