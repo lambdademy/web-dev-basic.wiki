@@ -68,7 +68,10 @@ https://medium.com/@vince_umo_34593/vue-js-101-todo-pwa-tutorial-ea96eb4e64b1
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
-# 3.3 (Optional / Advanced) Bài tập về cách xây dựng Todo app sử dụng Vue Cli
+# 3.3 (Optional / Advanced) Bài tập nâng cao
 
-https://www.youtube.com/watch?v=A5S23KS_-bU
+Đây là 2 bài tập để bạn tìm hiểu sâu hơn và rèn luyện nhiều hơn về Vue, đây là bài không bắt buộc nhưng nếu bạn làm được thì rất tốt. 
+
+- Bài tập về cách xây dựng Todo app sử dụng Vue Cli https://www.youtube.com/watch?v=A5S23KS_-bU
+- Bài tập xây dựng 1 mini app - Income Tax Calculator: https://hackernoon.com/a-progressive-web-app-in-vue-tutorial-part-1-the-vue-app-f9231b032a0b
 
