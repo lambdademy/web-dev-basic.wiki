@@ -68,3 +68,7 @@ https://medium.com/@vince_umo_34593/vue-js-101-todo-pwa-tutorial-ea96eb4e64b1
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
+# 3.3 (Optional / Advanced) Bài tập về cách xây dựng Todo app sử dụng Vue Cli
+
+https://www.youtube.com/watch?v=A5S23KS_-bU
+
