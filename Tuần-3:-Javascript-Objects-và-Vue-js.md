@@ -47,6 +47,8 @@ Hãy xem tại web của Vue Js:
 - (Tiếng Việt) https://vi.vuejs.org/v2/guide/#
 - (Tiếng Anh) https://vuejs.org/v2/guide/#
 
+Bạn nên cố gắng xem hết bộ hướng dẫn này: https://scrimba.com/p/pXKqta/cQ3QVcr
+
 
 Bây giờ là lúc xem 1 ít video nếu bạn muốn xem chi tiết hơn nữa
 
