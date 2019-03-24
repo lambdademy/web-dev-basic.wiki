@@ -22,7 +22,7 @@ Bạn hãy tạo 1 project trên Repl.it, với mỗi bài bên dưới, bạn h
 
 Sau đó submit lên https://discord.gg/hKz2eNN
 
-**Submissions 3.1.2**
+**Submissions 3.1.2** (Optional)
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của video sau https://www.youtube.com/watch?v=HB1ZC7czKRs (~ 25 phút) . 
 
@@ -42,15 +42,17 @@ Yay, đến phần thú vị rồi đây!
 
 Vuejs (phát âm là /vjuː/, giống như view trong tiếng Anh) là framework cực kỳ đơn giản để thực hiện 1 web app vừa nhẹ, nhanh, và mạnh mẽ. Lý do lựa chọn thì rất nhiều và bạn sẽ từ từ nhận thấy. 
 
-Bây giờ là lúc xem 1 ít video:
+Hãy xem tại web của Vue Js: 
+
+- (Tiếng Việt) https://vi.vuejs.org/v2/guide/#
+- (Tiếng Anh) https://vuejs.org/v2/guide/#
+
+
+Bây giờ là lúc xem 1 ít video nếu bạn muốn xem chi tiết hơn nữa
 
 - (Tiếng Việt) https://www.youtube.com/watch?v=Lo9v_7tJQSQ&list=PLb9GOiDj30nSOhB6eBGPXwI0Rn2SJKls- (Bạn chỉ xem từ Section 1 tới Section 3, không cần phải hiểu hết mọi thứ mà cố gắng xem qua hết )
 - (Tiếng Anh) https://www.youtube.com/watch?v=5LYrN_cAJoA&list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa (Bạn chỉ cần xem đến tutorial 13) 
 
-Nếu bạn muốn đọc kỹ hơn thì hay xem tại web của Vue Js: 
-
-- (Tiếng Việt) https://vi.vuejs.org/v2/guide/#
-- (Tiếng Anh) https://vuejs.org/v2/guide/#
 
 
 **Submissions 3.2.1**
