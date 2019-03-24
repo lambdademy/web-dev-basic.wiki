@@ -62,7 +62,7 @@ Bây giờ là lúc xem 1 ít video nếu bạn muốn xem chi tiết hơn nữa
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của bài viết sau để tạo Todo List app đơn giản: 
 https://medium.com/@bensigo/getting-started-with-vue-js-2-0-building-a-simple-todo-list-app-12c5cd5f627c
 
-**Submissions 3.2.2**
+**Submissions 3.2.2** (Optional)
 
 Bạn hãy tạo 1 project trên Repl.it và làm theo hướng dẫn của bài viết sau để tạo Todo List app phức tạp hơn 1 xíu. 
 https://medium.com/@vince_umo_34593/vue-js-101-todo-pwa-tutorial-ea96eb4e64b1
