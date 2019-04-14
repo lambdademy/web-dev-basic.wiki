@@ -12,5 +12,9 @@ Bài tập dành cho các bạn:
 4. Push lên github pages và lấy link github.io 
 5. Điều chỉnh, thay đổi Form Post Job bổ sung thêm 1 trường thông tin là: Đường link Linkedin. 
 
+Sau đó hãy submit kết quả (link github.io của project) của bạn vào đây: https://discord.gg/aDAGZ6
+
+Như vậy là bạn đã hoàn thành những kiến thức căn bản nhất và đủ để xây dựng 1 ứng dụng web rồi đó. 
+
 
 
